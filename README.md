@@ -4,7 +4,7 @@
 
 [![HOL Guard Scanner](https://img.shields.io/badge/HOL%20Guard-configured-00a67e)](https://github.com/hashgraph-online/hol-guard)
 [![MCP Transport](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://cyberstory.ai/mcp)
-[![Official MCP Registry](https://img.shields.io/badge/Official%20Registry-io.github.PeacekeeperMCP%2Fcyberstory-ai-informational)](https://registry.modelcontextprotocol.io/v0.1/servers?search=PeacekeeperMCP)
+[![Official MCP Registry](https://img.shields.io/badge/Official%20Registry-io.github.PeacekeeperMCP%2Fcyberstory--ai-informational)](https://registry.modelcontextprotocol.io/v0.1/servers?search=PeacekeeperMCP)
 
 Official remote MCP server for CyberStory AI. Browse and author interactive CyberStory fiction, search published stories and reading adventures, create and revise drafts, set cover/scene art styles, and submit stories for review.
 
