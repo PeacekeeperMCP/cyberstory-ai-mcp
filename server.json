@@ -3,7 +3,7 @@
   "name": "io.github.PeacekeeperMCP/cyberstory-ai",
   "title": "CyberStory AI",
   "description": "Draft interactive stories, rewrite scenes, pick art styles, and submit stories for review.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://cyberstory.ai/connect",
   "repository": {
     "url": "https://github.com/PeacekeeperMCP/cyberstory-ai-mcp",

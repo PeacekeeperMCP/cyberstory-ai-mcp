@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cyberstory-ai",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official remote MCP server for CyberStory AI. Browse and author interactive CyberStory fiction, search published stories and reading adventures, create and revise drafts, set cover/scene art styles, and submit stories for review.",
   "author": {
     "name": "Peacekeeper Enterprises, LLC",
