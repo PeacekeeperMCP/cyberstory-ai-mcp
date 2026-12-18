@@ -1,7 +1,7 @@
 # CyberStory AI MCP
 
 <div align="center">
-<img src="./assets/icon.svg" width=50%> 
+<img src="./assets/icon.svg" width=20%> 
 </div>
 
 [![HOL Guard Scanner](https://img.shields.io/badge/HOL%20Guard-configured-00a67e)](https://github.com/hashgraph-online/hol-guard)
