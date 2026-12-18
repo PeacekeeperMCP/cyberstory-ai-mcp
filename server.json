@@ -7,7 +7,8 @@
   "websiteUrl": "https://cyberstory.ai/connect",
   "repository": {
     "url": "https://github.com/PeacekeeperMCP/cyberstory-ai-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1502032880"
   },
   "icons": [
     {
