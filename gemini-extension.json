@@ -1,0 +1,15 @@
+{
+  "name": "cyberstory-ai",
+  "version": "1.0.0",
+  "description": "Draft interactive stories, rewrite scenes, pick art styles, and submit stories for review.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "cyberstory-ai": {
+      "type": "http",
+      "url": "https://cyberstory.ai/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

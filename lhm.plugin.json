@@ -1,0 +1,84 @@
+{
+  "identifier": "cyberstory-ai",
+  "name": "CyberStory AI",
+  "version": "1.0.0",
+  "description": "Official remote MCP server for CyberStory AI. Browse and author interactive CyberStory fiction, search published stories and reading adventures, create and revise drafts, set cover/scene art styles, and submit stories for review.",
+  "author": "PeacekeeperMCP",
+  "authorUrl": "https://github.com/PeacekeeperMCP",
+  "homepage": "https://cyberstory.ai",
+  "icon": "https://raw.githubusercontent.com/PeacekeeperMCP/cyberstory-ai-mcp/main/assets/icon.png",
+  "category": "media-generate",
+  "tags": [
+    "cyberstory-ai",
+    "interactive-fiction",
+    "remote-mcp",
+    "oauth"
+  ],
+  "cloudEndpoint": "https://cyberstory.ai/mcp",
+  "tools": [
+    {
+      "name": "search_stories",
+      "description": "Find published CyberStory stories by title, description, or genre and return book links.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "list_my_stories",
+      "description": "List your authored story titles, descriptions, and publishing status.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "list_my_adventures",
+      "description": "List your recent reading adventures and links to resume reading.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "get_story_draft",
+      "description": "Inspect a story draft and check whether submitting it for publishing is currently free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "create_story_draft",
+      "description": "Draft a new interactive story from an idea (counts toward daily draft limit).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "revise_story_draft",
+      "description": "Regenerate an existing story draft from a new or refined idea.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "set_story_image_style",
+      "description": "Choose the cover and scene art style for a story draft.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "submit_story_for_review",
+      "description": "Submit a draft to the CyberStory review queue for publishing (may spend usage credits unless free).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}

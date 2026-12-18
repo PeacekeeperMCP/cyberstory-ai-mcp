@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cyberstory-ai-marketplace",
+  "description": "Official CyberStory AI Claude Code plugin.",
+  "owner": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "email": "mcp@peacekeeper.com",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "plugins": [
+    {
+      "name": "cyberstory-ai",
+      "source": "./",
+      "description": "Draft interactive stories, rewrite scenes, pick art styles, and submit stories for review.",
+      "category": "productivity",
+      "tags": [
+        "cyberstory",
+        "storytelling",
+        "creative-writing",
+        "remote-mcp"
+      ]
+    }
+  ]
+}
