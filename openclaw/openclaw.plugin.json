@@ -1,0 +1,32 @@
+{
+  "id": "cyberstory-ai",
+  "name": "CyberStory AI",
+  "description": "Browse and author interactive CyberStory fiction, manage story drafts, choose cover and scene art styles, and submit stories for review via OAuth MCP.",
+  "version": "1.0.1",
+  "categories": [
+    "media"
+  ],
+  "homepage": "https://cyberstory.ai",
+  "privacyPolicyUrl": "https://cyberstory.ai/privacy",
+  "termsOfServiceUrl": "https://cyberstory.ai/terms",
+  "recommendedPrompts": [
+    "Search CyberStory AI for published fantasy stories.",
+    "List my authored CyberStory drafts and recent reading adventures."
+  ],
+  "activation": {
+    "onStartup": false
+  },
+  "mcpServers": {
+    "cyberstory-ai": {
+      "transport": "streamable-http",
+      "url": "https://cyberstory.ai/mcp",
+      "auth": "oauth",
+      "description": "Connect your CyberStory AI account via OAuth 2.1."
+    }
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

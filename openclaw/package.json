@@ -1,0 +1,55 @@
+{
+  "name": "@peacekeepermcp/cyberstory-ai",
+  "version": "1.0.1",
+  "description": "Official remote MCP server plugin for CyberStory AI. Browse published stories and reading adventures, create and revise drafts, pick art styles, and submit stories for review.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "email": "mcp@peacekeeper.com",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "homepage": "https://cyberstory.ai/connect",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeacekeeperMCP/cyberstory-ai-mcp.git",
+    "directory": "openclaw"
+  },
+  "bugs": {
+    "url": "https://github.com/PeacekeeperMCP/cyberstory-ai-mcp/issues"
+  },
+  "keywords": [
+    "cyberstory-ai",
+    "mcp",
+    "oauth",
+    "interactive-fiction",
+    "story-authoring",
+    "creative-writing"
+  ],
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "hostTargets": [
+      "openclaw"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.1",
+      "minGatewayVersion": "2026.12.1"
+    },
+    "build": {
+      "openclawVersion": "2026.12.1"
+    },
+    "install": {
+      "clawhubSpec": "@peacekeepermcp/cyberstory-ai",
+      "minHostVersion": ">=2026.12.1"
+    }
+  }
+}
