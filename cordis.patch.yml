@@ -1,0 +1,9 @@
+- insert:
+    - id: mcp-server-cyberstory-ai
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: cyberstory-ai
+        transport: streamable-http
+        url: https://cyberstory.ai/mcp
+        oauth:
+          credentialKey: mcp-client/cyberstory-ai
