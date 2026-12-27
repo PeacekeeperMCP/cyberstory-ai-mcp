@@ -1,5 +1,7 @@
 # CyberStory AI MCP
 
+<meta name="mcpmails-verify" content="cyberstory-ai">
+
 <div align="center">
 <img src="./assets/icon.svg"> 
 </div>
