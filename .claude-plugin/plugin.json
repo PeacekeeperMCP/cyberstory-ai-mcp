@@ -1,7 +1,7 @@
 {
   "name": "cyberstory-ai",
   "displayName": "CyberStory AI",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Official remote MCP server for CyberStory AI. Browse and author interactive CyberStory fiction, search published stories and reading adventures, create and revise drafts, set cover/scene art styles, and submit stories for review.",
   "author": {
     "name": "Peacekeeper Enterprises, LLC",
@@ -19,12 +19,13 @@
   ],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://cyberstory.ai/connect",
-  "supportUrl": "https://www.peacekeeper.com/",
+  "supportUrl": "https://cyberstory.ai/connect",
   "privacyPolicyUrl": "https://cyberstory.ai/privacy",
   "termsOfServiceUrl": "https://cyberstory.ai/terms",
   "network": {
     "hosts": [
-      "cyberstory.ai"
+      "cyberstory.ai",
+      "sgsucufgfaprjgifxyhr.supabase.co"
     ]
   },
   "skills": "./skills/",

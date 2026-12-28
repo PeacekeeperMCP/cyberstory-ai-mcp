@@ -1,6 +1,6 @@
 {
   "name": "@peacekeepermcp/cyberstory-ai-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Official remote MCP server for CyberStory AI (Streamable HTTP + OAuth 2.1). Browse and author interactive fiction, manage story drafts, set art styles, and submit stories for review.",
   "license": "MIT",
   "author": {

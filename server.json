@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.PeacekeeperMCP/cyberstory-ai",
   "title": "CyberStory AI",
-  "description": "Draft interactive stories, rewrite scenes, pick art styles, and submit stories for review.",
-  "version": "1.0.1",
+  "description": "Draft, revise, and style interactive stories, then submit them for review.",
+  "version": "1.0.2",
   "websiteUrl": "https://cyberstory.ai/connect",
   "repository": {
     "url": "https://github.com/PeacekeeperMCP/cyberstory-ai-mcp",

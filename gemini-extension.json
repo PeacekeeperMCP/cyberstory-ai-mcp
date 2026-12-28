@@ -1,7 +1,7 @@
 {
   "name": "cyberstory-ai",
-  "version": "1.0.1",
-  "description": "Draft interactive stories, rewrite scenes, pick art styles, and submit stories for review.",
+  "version": "1.0.2",
+  "description": "Draft, revise, and style interactive stories, then submit them for review.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "cyberstory-ai": {

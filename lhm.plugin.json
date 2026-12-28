@@ -1,11 +1,11 @@
 {
   "identifier": "cyberstory-ai",
   "name": "CyberStory AI",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Official remote MCP server for CyberStory AI. Browse and author interactive CyberStory fiction, search published stories and reading adventures, create and revise drafts, set cover/scene art styles, and submit stories for review.",
-  "author": "PeacekeeperMCP",
-  "authorUrl": "https://github.com/PeacekeeperMCP",
-  "homepage": "https://cyberstory.ai",
+  "author": "Peacekeeper Enterprises, LLC",
+  "authorUrl": "https://www.peacekeeper.com/",
+  "homepage": "https://cyberstory.ai/connect",
   "icon": "https://raw.githubusercontent.com/PeacekeeperMCP/cyberstory-ai-mcp/main/assets/icon.png",
   "category": "media-generate",
   "tags": [
@@ -18,66 +18,167 @@
   "tools": [
     {
       "name": "search_stories",
-      "description": "Find published CyberStory stories by title, description, or genre and return book links.",
+      "description": "Find published CyberStory stories by title, description, or genre and return book and free-opening links.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {
+          "query": {
+            "type": "string",
+            "maxLength": 100,
+            "default": "",
+            "description": "Words to match in a story title, description, or genre."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30,
+            "default": 10,
+            "description": "Maximum number of stories to return."
+          }
+        },
+        "additionalProperties": false
       }
     },
     {
       "name": "list_my_stories",
-      "description": "List your authored story titles, descriptions, and publishing status.",
+      "description": "List your own story titles, descriptions, and publishing status without revealing private generation instructions.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {},
+        "additionalProperties": false
       }
     },
     {
       "name": "list_my_adventures",
-      "description": "List your recent reading adventures and links to resume reading.",
+      "description": "List your own recent adventures and links to resume reading in CyberStory.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {},
+        "additionalProperties": false
       }
     },
     {
       "name": "get_story_draft",
-      "description": "Inspect a story draft and check whether submitting it for publishing is currently free.",
+      "description": "Show one of your story drafts and whether publishing it is currently free.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {
+          "storyId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Draft ID from create_story_draft or list_my_stories."
+          }
+        },
+        "required": [
+          "storyId"
+        ],
+        "additionalProperties": false
       }
     },
     {
       "name": "create_story_draft",
-      "description": "Draft a new interactive story from an idea (counts toward daily draft limit).",
+      "description": "Draft a new interactive story from an idea, like the story creator page. Free; counts toward the daily draft limit. Not published until submitted for review.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {
+          "idea": {
+            "type": "string",
+            "minLength": 20,
+            "maxLength": 4000,
+            "description": "Story idea: setting, protagonist, conflict, tone (at least a sentence or two)."
+          },
+          "outlineMode": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "authored"
+            ],
+            "description": "auto = AI plans chapters; authored = creator writes the outline in the app."
+          }
+        },
+        "required": [
+          "idea"
+        ],
+        "additionalProperties": false
       }
     },
     {
       "name": "revise_story_draft",
-      "description": "Regenerate an existing story draft from a new or refined idea.",
+      "description": "Regenerate (overwrite) an existing draft from a new or refined idea. Counts toward the daily draft limit.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {
+          "storyId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Draft ID."
+          },
+          "idea": {
+            "type": "string",
+            "minLength": 20,
+            "maxLength": 4000,
+            "description": "Updated story idea."
+          }
+        },
+        "required": [
+          "storyId",
+          "idea"
+        ],
+        "additionalProperties": false
       }
     },
     {
       "name": "set_story_image_style",
-      "description": "Choose the cover and scene art style for a story draft.",
+      "description": "Choose the art style used for a draft's cover and scene images.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {
+          "storyId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Draft ID."
+          },
+          "imageStyle": {
+            "type": "string",
+            "enum": [
+              "first_person_game",
+              "photorealistic",
+              "oil_painting",
+              "anime",
+              "watercolor",
+              "pixel_art",
+              "charcoal_parchment",
+              "woodcut",
+              "storybook",
+              "noir_comic",
+              "romance_illustration"
+            ],
+            "description": "Art style."
+          }
+        },
+        "required": [
+          "storyId",
+          "imageStyle"
+        ],
+        "additionalProperties": false
       }
     },
     {
       "name": "submit_story_for_review",
-      "description": "Submit a draft to the CyberStory review queue for publishing (may spend usage credits unless free).",
+      "description": "Send a draft to the CyberStory review queue for publishing. May spend Usage Credits unless publishing is free; check get_story_draft first and confirm with the user.",
       "inputSchema": {
         "type": "object",
-        "properties": {}
+        "properties": {
+          "storyId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Draft ID."
+          }
+        },
+        "required": [
+          "storyId"
+        ],
+        "additionalProperties": false
       }
     }
   ]
