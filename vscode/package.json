@@ -1,0 +1,60 @@
+{
+  "name": "cyberstory-ai-mcp",
+  "displayName": "CyberStory AI MCP",
+  "description": "Connects VS Code to CyberStory AI via remote MCP (Streamable HTTP + OAuth 2.1). Requires GitHub Copilot Chat or a compatible VS Code chat agent. Free to browse/draft; publishing may use credits.",
+  "version": "1.0.2",
+  "publisher": "peacekeeper",
+  "pricing": "Free",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#1b1433",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "remote-mcp",
+    "oauth",
+    "copilot",
+    "chat",
+    "agent",
+    "language-model-tools",
+    "cyberstory-ai",
+    "interactive-fiction",
+    "story-authoring",
+    "creative-writing",
+    "writing"
+  ],
+  "main": "./extension.js",
+  "browser": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      {
+        "id": "cyberstory-ai",
+        "label": "CyberStory AI"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PeacekeeperMCP/cyberstory-ai-mcp.git"
+  },
+  "homepage": "https://cyberstory.ai/connect",
+  "bugs": {
+    "url": "https://github.com/PeacekeeperMCP/cyberstory-ai-mcp/issues",
+    "email": "mcp@peacekeeper.com"
+  },
+  "qna": "marketplace",
+  "scripts": {
+    "check": "node --check extension.js"
+  }
+}
